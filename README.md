@@ -21,7 +21,7 @@ const rayandika = {
   role:    "AI Agent Engineer",
   based:   "Bandung, Indonesia 🇮🇩",
   now:     "leading engineering @ Potenlab, building multi-agent systems",
-  since:   "2022, shipping software (web, mobile, payments, maps)",
+  before:  "5 years shipping software (web, mobile, payments, maps)",
   builds:  ["AI agent teams", "workflows that do the work", "software that holds it together"],
   fuel:    ["☕", "neovim", "way too many agent tabs"],
   motto:   "less, but better.",
