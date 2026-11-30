@@ -21,7 +21,7 @@ const rayandika = {
   role:    "AI Agent Engineer",
   based:   "Bandung, Indonesia 🇮🇩",
   now:     "leading engineering @ Potenlab, building multi-agent systems",
-  before:  "4+ years shipping software (web, mobile, payments, maps)",
+  since:   "2022, shipping software (web, mobile, payments, maps)",
   builds:  ["AI agent teams", "workflows that do the work", "software that holds it together"],
   fuel:    ["☕", "neovim", "way too many agent tabs"],
   motto:   "less, but better.",
@@ -85,9 +85,11 @@ flowchart LR
 
 | | project | what it is | built with |
 |:-:|---|---|---|
-| 📁 01 | **[Harness Agent Canvas](https://github.com/mrayandika15/harness-agent-canvas)** | Design an agent's steps on a node canvas, trigger it from chat, watch tool output stream back. | Next.js · TypeScript · React Flow · Zustand |
-| 📁 02 | **IPMS + INTI PAY** | Corporate site, CMS, and an online payment point for a Bandung manufacturing company. | React · Express · PostgreSQL |
-| 📁 03 | **Soccer Chief** | Online field booking for a Jakarta mini soccer venue, led end to end. | Next.js · Express · MongoDB |
+| 📁 01 | **[Kiyoo.id](https://mrayandika15.github.io/rayandika/work/kiyoo/)** | AI back office for an online shop: agents log every payment from Gmail and show real profit on 1,083 orders (net ROAS 4.82). | Next.js · Supabase · Gmail API |
+| 📁 02 | **[Landing pages, 2 brands](https://mrayandika15.github.io/rayandika/work/landing-pages/)** | ZELKA Labs went from invisible to page 1 of Google; YVYLORA got a premium brand page. Both score 98 on PageSpeed. | SEO · Search Console · web performance |
+| 📁 03 | **[OpenCraft document agent](https://mrayandika15.github.io/rayandika/work/opencraft-docs/)** | A RAG document agent: one chat message becomes a numbered, branded price quote, filed in Google Drive. | Next.js · Supabase · Claude Code · Drive API |
+| 📁 04 | **[Trina AX](https://mrayandika15.github.io/rayandika/work/trina-ax/)** | Self-hosted Claude Code and Codex for a whole company, with shared skills and per-person access. Open source, 445 ⭐. | TypeScript · Bun · Go · MCP |
+| 📁 05 | **[Harness Agent Canvas](https://github.com/mrayandika15/harness-agent-canvas)** | Design an agent's steps on a node canvas, trigger it from chat, watch tool output stream back. | Next.js · TypeScript · React Flow · Zustand |
 
 <details>
 <summary>🎈 <b>playground</b> <i>(small things, just for fun)</i></summary>
